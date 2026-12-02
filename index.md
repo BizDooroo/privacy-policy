@@ -18,4 +18,4 @@ title: 개인정보 처리방침
 - [체스리가도 개인정보 처리방침](chessrigado) · [English](chessrigado_en)
 - [장기리가도 개인정보 처리방침](jangirigado) · [English](jangirigado_en)
 - [겨울 방학 개인정보 처리방침](winter_vacation) · [English](winter_vacation_en)
-- [큐브 풀이 개인정보 처리방침 개인정보 처리방침](cubesolver)
+- [큐브 풀이 개인정보 처리방침 개인정보 처리방침](cubesolver) · [English](cubesolver_en)
