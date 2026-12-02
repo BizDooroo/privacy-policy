@@ -1,6 +1,6 @@
 ---
 layout: post
-title: 큐브 풀이 개인정보 처리방침 개인정보 처리방침
+title: 큐브 풀이 개인정보 처리방침
 ---
 
 [English](cubesolver_en)
