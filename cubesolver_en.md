@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Cube Solver Privacy Policy Privacy Policy
+title: Cube Solver Privacy Policy
 ---
 
 [한국어](cubesolver)
